@@ -1,0 +1,1 @@
+[Repository](https://github.com/open-okr/open-okr) | [Docs index](https://github.com/open-okr/open-okr/blob/main/docs/README.md) | [Issues](https://github.com/open-okr/open-okr/issues) | [Licence: AGPL-3.0](https://github.com/open-okr/open-okr/blob/main/LICENSE) | [Security policy](https://github.com/open-okr/open-okr/blob/main/SECURITY.md)
